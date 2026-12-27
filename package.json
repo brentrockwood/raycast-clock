@@ -4,7 +4,7 @@
   "title": "Clock",
   "description": "Shows the current time and date as a widget in Root Search",
   "icon": "icon.png",
-  "author": "brent",
+  "author": "brent_rockwood",
   "categories": ["Productivity"],
   "license": "MIT",
   "commands": [],

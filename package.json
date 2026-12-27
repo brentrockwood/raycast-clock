@@ -1,0 +1,31 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "clock",
+  "title": "Clock",
+  "description": "Shows the current time and date as a widget in Root Search",
+  "icon": "icon.png",
+  "author": "brent",
+  "categories": ["Productivity"],
+  "license": "MIT",
+  "commands": [],
+  "widgets": [
+    {
+      "name": "clock",
+      "title": "Clock",
+      "description": "The current time and date"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.18.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "typescript": "^5.8.0"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "lint": "ray lint"
+  }
+}

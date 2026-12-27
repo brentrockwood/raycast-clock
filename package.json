@@ -25,7 +25,6 @@
   },
   "scripts": {
     "build": "ray build",
-    "dev": "ray develop",
-    "lint": "ray lint"
+    "dev": "ray develop"
   }
 }
